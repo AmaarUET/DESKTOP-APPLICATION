@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Forms",
+    "\\Forms\\AdminDashboard",
+    "\\Forms\\AdminLogin",
+    "\\Forms\\FeeManagement",
+    "\\Forms\\StudentLogin"
+  ],
+  "SelectedNode": "\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}

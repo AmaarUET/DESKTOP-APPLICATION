@@ -1,0 +1,180 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Downloads\\FeeManagement_Visual_Designer_Forms\\Forms\\AdminDashboard\\AdminDashboardForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\AppData\\Local\\Temp\\80dd3185-6ca2-42b5-86b1-ee659141608c_FeeManagement_Physical_Designer_Forms.zip.08c\\Forms\\FeeManagement\\FeeSubmissionForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\FeeManagement\\FeeSubmissionForm.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Forms\\FeeManagement\\FeeSubmissionForm.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\FeeManagement\\FeeSubmissionForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Forms\\FeeManagement\\FeeSubmissionForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\AdminLogin\\AdminLoginForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Forms\\AdminLogin\\AdminLoginForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\AdminDashboard\\AdminDashboardForm.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Forms\\AdminDashboard\\AdminDashboardForm.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\AdminDashboard\\AdminDashboardForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Forms\\AdminDashboard\\AdminDashboardForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\StudentLogin\\StudentLoginForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Forms\\StudentLogin\\StudentLoginForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\StudentGridHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Forms\\StudentGridHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminDashboardForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\FeeManagement_Visual_Designer_Forms\\Forms\\AdminDashboard\\AdminDashboardForm.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Downloads\\FeeManagement_Visual_Designer_Forms\\Forms\\AdminDashboard\\AdminDashboardForm.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\FeeManagement_Visual_Designer_Forms\\Forms\\AdminDashboard\\AdminDashboardForm.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Downloads\\FeeManagement_Visual_Designer_Forms\\Forms\\AdminDashboard\\AdminDashboardForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:06:42.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FeeSubmissionForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\FeeManagement\\FeeSubmissionForm.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\FeeManagement\\FeeSubmissionForm.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\FeeManagement\\FeeSubmissionForm.Designer.cs",
+              "RelativeToolTip": "Forms\\FeeManagement\\FeeSubmissionForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:00:26.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T13:37:14.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FeeSubmissionForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\AppData\\Local\\Temp\\80dd3185-6ca2-42b5-86b1-ee659141608c_FeeManagement_Physical_Designer_Forms.zip.08c\\Forms\\FeeManagement\\FeeSubmissionForm.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\AppData\\Local\\Temp\\80dd3185-6ca2-42b5-86b1-ee659141608c_FeeManagement_Physical_Designer_Forms.zip.08c\\Forms\\FeeManagement\\FeeSubmissionForm.cs",
+              "ToolTip": "C:\\Users\\User\\AppData\\Local\\Temp\\80dd3185-6ca2-42b5-86b1-ee659141608c_FeeManagement_Physical_Designer_Forms.zip.08c\\Forms\\FeeManagement\\FeeSubmissionForm.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\AppData\\Local\\Temp\\80dd3185-6ca2-42b5-86b1-ee659141608c_FeeManagement_Physical_Designer_Forms.zip.08c\\Forms\\FeeManagement\\FeeSubmissionForm.cs [Read Only]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:03:51.493Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FeeSubmissionForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\FeeManagement\\FeeSubmissionForm.cs",
+              "RelativeDocumentMoniker": "Forms\\FeeManagement\\FeeSubmissionForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\FeeManagement\\FeeSubmissionForm.cs",
+              "RelativeToolTip": "Forms\\FeeManagement\\FeeSubmissionForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:00:23.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminLoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\AdminLogin\\AdminLoginForm.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminLogin\\AdminLoginForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\AdminLogin\\AdminLoginForm.cs",
+              "RelativeToolTip": "Forms\\AdminLogin\\AdminLoginForm.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T13:59:38.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminDashboardForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\AdminDashboard\\AdminDashboardForm.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminDashboard\\AdminDashboardForm.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\AdminDashboard\\AdminDashboardForm.Designer.cs",
+              "RelativeToolTip": "Forms\\AdminDashboard\\AdminDashboardForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T13:59:28.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentGridHelper.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\StudentGridHelper.cs",
+              "RelativeDocumentMoniker": "Forms\\StudentGridHelper.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\StudentGridHelper.cs",
+              "RelativeToolTip": "Forms\\StudentGridHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T13:37:00.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminDashboardForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\AdminDashboard\\AdminDashboardForm.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminDashboard\\AdminDashboardForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\AdminDashboard\\AdminDashboardForm.cs",
+              "RelativeToolTip": "Forms\\AdminDashboard\\AdminDashboardForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T13:36:53.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StudentLoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\StudentLogin\\StudentLoginForm.cs",
+              "RelativeDocumentMoniker": "Forms\\StudentLogin\\StudentLoginForm.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\UET books\\c#\\desktop\\desktop\\Forms\\StudentLogin\\StudentLoginForm.cs",
+              "RelativeToolTip": "Forms\\StudentLogin\\StudentLoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T13:37:06.697Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
